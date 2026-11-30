@@ -1,11 +1,11 @@
 {
   "stats": {
     "total_collections": 34,
-    "total_events": 5536585,
-    "total_hazard_items": 5605158,
-    "total_impact_items": 12964859,
+    "total_events": 5538274,
+    "total_hazard_items": 5606846,
+    "total_impact_items": 12990807,
     "total_response_items": 27016,
-    "generated_at": "2026-11-29T02:04:39.036084+00:00"
+    "generated_at": "2026-11-30T02:04:30.789011+00:00"
   },
   "sources": [
     {
@@ -50,13 +50,13 @@
     },
     {
       "source": "gdacs",
-      "events": 317610,
-      "hazards": 317610,
-      "impacts": 514591,
+      "events": 318010,
+      "hazards": 318010,
+      "impacts": 514802,
       "response": 0,
-      "total_items": 1149811,
+      "total_items": 1150822,
       "earliest": "1900-01-01T00:00:00+00:00",
-      "latest": "2026-11-28T01:08:45+00:00"
+      "latest": "2026-11-29T07:34:59+00:00"
     },
     {
       "source": "gfd",
@@ -100,11 +100,11 @@
     },
     {
       "source": "idmc-idu",
-      "events": 38465,
+      "events": 38466,
       "hazards": 0,
-      "impacts": 116137,
+      "impacts": 116138,
       "response": 0,
-      "total_items": 154602,
+      "total_items": 154604,
       "earliest": "2008-01-01T00:00:00+00:00",
       "latest": "2026-11-26T00:00:00+00:00"
     },
@@ -120,23 +120,23 @@
     },
     {
       "source": "pdc",
-      "events": 503045,
-      "hazards": 503048,
-      "impacts": 11542321,
+      "events": 504032,
+      "hazards": 504035,
+      "impacts": 11568047,
       "response": 0,
-      "total_items": 12548414,
+      "total_items": 12576114,
       "earliest": "2015-01-29T01:39:00+00:00",
-      "latest": "2026-11-30T06:00:00+00:00"
+      "latest": "2026-12-01T12:00:00+00:00"
     },
     {
       "source": "usgs",
-      "events": 4023144,
-      "hazards": 4023143,
-      "impacts": 19087,
+      "events": 4023445,
+      "hazards": 4023444,
+      "impacts": 19097,
       "response": 0,
-      "total_items": 8065374,
+      "total_items": 8065986,
       "earliest": "1990-01-01T00:22:33.990000+00:00",
-      "latest": "2026-11-27T23:59:10.487000+00:00"
+      "latest": "2026-11-28T23:59:11.430000+00:00"
     }
   ]
 }
