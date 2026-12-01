@@ -1,11 +1,11 @@
 {
   "stats": {
     "total_collections": 34,
-    "total_events": 5538274,
-    "total_hazard_items": 5606846,
-    "total_impact_items": 12990807,
-    "total_response_items": 27016,
-    "generated_at": "2026-11-30T02:04:30.789011+00:00"
+    "total_events": 5539675,
+    "total_hazard_items": 5608239,
+    "total_impact_items": 13017000,
+    "total_response_items": 27052,
+    "generated_at": "2026-12-01T02:04:21.917282+00:00"
   },
   "sources": [
     {
@@ -23,8 +23,8 @@
       "events": 66,
       "hazards": 465,
       "impacts": 0,
-      "response": 21449,
-      "total_items": 21980,
+      "response": 21485,
+      "total_items": 22016,
       "earliest": "1984-03-01T00:00:00+00:00",
       "latest": "2026-11-27T00:25:36.698080+00:00"
     },
@@ -40,23 +40,23 @@
     },
     {
       "source": "emdat",
-      "events": 22516,
-      "hazards": 22516,
-      "impacts": 58848,
+      "events": 22535,
+      "hazards": 22535,
+      "impacts": 58887,
       "response": 0,
-      "total_items": 103880,
+      "total_items": 103957,
       "earliest": "1950-01-01T00:00:00+00:00",
-      "latest": "2026-11-17T00:00:00+00:00"
+      "latest": "2026-11-24T00:00:00+00:00"
     },
     {
       "source": "gdacs",
-      "events": 318010,
-      "hazards": 318010,
-      "impacts": 514802,
+      "events": 318227,
+      "hazards": 318227,
+      "impacts": 518317,
       "response": 0,
-      "total_items": 1150822,
+      "total_items": 1154771,
       "earliest": "1900-01-01T00:00:00+00:00",
-      "latest": "2026-11-29T07:34:59+00:00"
+      "latest": "2026-11-30T10:33:59+00:00"
     },
     {
       "source": "gfd",
@@ -100,13 +100,13 @@
     },
     {
       "source": "idmc-idu",
-      "events": 38466,
+      "events": 38474,
       "hazards": 0,
-      "impacts": 116138,
+      "impacts": 116146,
       "response": 0,
-      "total_items": 154604,
+      "total_items": 154620,
       "earliest": "2008-01-01T00:00:00+00:00",
-      "latest": "2026-11-26T00:00:00+00:00"
+      "latest": "2026-11-27T00:00:00+00:00"
     },
     {
       "source": "ifrcevent",
@@ -120,23 +120,23 @@
     },
     {
       "source": "pdc",
-      "events": 504032,
-      "hazards": 504035,
-      "impacts": 11568047,
+      "events": 504887,
+      "hazards": 504890,
+      "impacts": 11590676,
       "response": 0,
-      "total_items": 12576114,
+      "total_items": 12600453,
       "earliest": "2015-01-29T01:39:00+00:00",
-      "latest": "2026-12-01T12:00:00+00:00"
+      "latest": "2026-12-02T15:00:00+00:00"
     },
     {
       "source": "usgs",
-      "events": 4023445,
-      "hazards": 4023444,
-      "impacts": 19097,
+      "events": 4023747,
+      "hazards": 4023746,
+      "impacts": 19099,
       "response": 0,
-      "total_items": 8065986,
+      "total_items": 8066592,
       "earliest": "1990-01-01T00:22:33.990000+00:00",
-      "latest": "2026-11-28T23:59:11.430000+00:00"
+      "latest": "2026-11-29T23:57:25.690000+00:00"
     }
   ]
 }
