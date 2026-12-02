@@ -1,11 +1,11 @@
 {
   "stats": {
     "total_collections": 34,
-    "total_events": 5539675,
-    "total_hazard_items": 5608239,
-    "total_impact_items": 13017000,
-    "total_response_items": 27052,
-    "generated_at": "2026-12-01T02:04:21.917282+00:00"
+    "total_events": 5541270,
+    "total_hazard_items": 5609832,
+    "total_impact_items": 13045109,
+    "total_response_items": 27226,
+    "generated_at": "2026-12-02T02:04:40.989269+00:00"
   },
   "sources": [
     {
@@ -20,13 +20,13 @@
     },
     {
       "source": "charter",
-      "events": 66,
-      "hazards": 465,
+      "events": 67,
+      "hazards": 469,
       "impacts": 0,
-      "response": 21485,
-      "total_items": 22016,
+      "response": 21659,
+      "total_items": 22195,
       "earliest": "1984-03-01T00:00:00+00:00",
-      "latest": "2026-11-27T00:25:36.698080+00:00"
+      "latest": "2026-12-01T18:19:49.397352+00:00"
     },
     {
       "source": "desinventar",
@@ -50,13 +50,13 @@
     },
     {
       "source": "gdacs",
-      "events": 318227,
-      "hazards": 318227,
-      "impacts": 518317,
+      "events": 318353,
+      "hazards": 318353,
+      "impacts": 519093,
       "response": 0,
-      "total_items": 1154771,
+      "total_items": 1155799,
       "earliest": "1900-01-01T00:00:00+00:00",
-      "latest": "2026-11-30T10:33:59+00:00"
+      "latest": "2026-12-01T08:03:53+00:00"
     },
     {
       "source": "gfd",
@@ -70,13 +70,13 @@
     },
     {
       "source": "glide",
-      "events": 7392,
-      "hazards": 7392,
+      "events": 7393,
+      "hazards": 7393,
       "impacts": 0,
       "response": 0,
-      "total_items": 14784,
+      "total_items": 14786,
       "earliest": "1956-07-16T00:00:00+00:00",
-      "latest": "2026-11-08T00:00:00+00:00"
+      "latest": "2026-11-30T00:00:00+00:00"
     },
     {
       "source": "ibtracs",
@@ -100,13 +100,13 @@
     },
     {
       "source": "idmc-idu",
-      "events": 38474,
+      "events": 38479,
       "hazards": 0,
-      "impacts": 116146,
+      "impacts": 116153,
       "response": 0,
-      "total_items": 154620,
+      "total_items": 154632,
       "earliest": "2008-01-01T00:00:00+00:00",
-      "latest": "2026-11-27T00:00:00+00:00"
+      "latest": "2026-11-30T00:00:00+00:00"
     },
     {
       "source": "ifrcevent",
@@ -120,23 +120,23 @@
     },
     {
       "source": "pdc",
-      "events": 504887,
-      "hazards": 504890,
-      "impacts": 11590676,
+      "events": 505985,
+      "hazards": 505988,
+      "impacts": 11617979,
       "response": 0,
-      "total_items": 12600453,
+      "total_items": 12629952,
       "earliest": "2015-01-29T01:39:00+00:00",
-      "latest": "2026-12-02T15:00:00+00:00"
+      "latest": "2026-12-02T22:00:00+00:00"
     },
     {
       "source": "usgs",
-      "events": 4023747,
-      "hazards": 4023746,
-      "impacts": 19099,
+      "events": 4024111,
+      "hazards": 4024110,
+      "impacts": 19122,
       "response": 0,
-      "total_items": 8066592,
+      "total_items": 8067343,
       "earliest": "1990-01-01T00:22:33.990000+00:00",
-      "latest": "2026-11-29T23:57:25.690000+00:00"
+      "latest": "2026-11-30T23:59:52.870000+00:00"
     }
   ]
 }
